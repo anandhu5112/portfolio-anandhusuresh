@@ -23,13 +23,10 @@
             <a class="nav__item" href="about.html">about</a>
           </nav>
           <div class="intro__actions">
-            <a class="cv-btn" href="#" download>
-              Download my cv
-              <img src="assets/icons/download.svg" width="12" height="12" alt="" />
-            </a>
             <button class="sound-toggle" type="button" aria-pressed="true" aria-label="Sound" title="Turn sound off">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 18 18" aria-hidden="true">
-                <g transform="scale(0.75)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6667" fill="none">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                <!-- 14px icon: stroke 2.1429 of 24 units = 1.25px -->
+                <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1429" fill="none">
                   <path class="sound-toggle__waves" d="M17 14a2.9 2.9 0 0 0 .74-.917c.172-.344.26-.711.26-1.083 0-.371-.088-.74-.26-1.082A2.9 2.9 0 0 0 17 10m1 9c.786-.38 1.5-.939 2.102-1.642a7.8 7.8 0 0 0 1.405-2.458c.325-.92.493-1.905.493-2.9s-.168-1.98-.493-2.9a7.8 7.8 0 0 0-1.405-2.457A6.5 6.5 0 0 0 18 5" />
                   <path d="M14 5.088v13.825c0 1.71-1.934 2.706-3.326 1.711L7.86 18.615a4.9 4.9 0 0 0-1.898-.822A4.93 4.93 0 0 1 2 12.959v-1.918a4.93 4.93 0 0 1 3.963-4.833 4.9 4.9 0 0 0 1.898-.823l2.813-2.009c1.392-.994 3.326 0 3.326 1.712Z" />
                   <path class="sound-toggle__slash" d="M3 3l18 18" />
@@ -54,11 +51,46 @@
         </a>
       </div>
 
+      <div class="intro__bottom">
+        <!-- Music player (Figma 1690:28755). music.js loads the songs; the disc
+             changes per song and spins while it plays. Starts at 70% volume. -->
+        <div class="player" data-player>
+          <button class="player__disc" type="button" aria-label="Play Motions by kerala dust">
+            <img class="player__art" src="assets/music/disc-motions.webp" width="200" height="200" alt="" />
+            <img class="player__hole" src="assets/music/hole.svg" width="10" height="10" alt="" />
+          </button>
+          <div class="player__body">
+            <div class="player__info">
+              <div class="player__meta" aria-live="polite">
+                <p class="player__title">Motions</p>
+                <p class="player__artist">kerala dust</p>
+              </div>
+              <div class="player__bar" role="slider" tabindex="0" aria-label="Song position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="player__fill"></span>
+              </div>
+            </div>
+            <div class="player__controls">
+              <button class="player__skip player__skip--prev" type="button" aria-label="Previous song">
+                <img src="assets/music/skip.svg" width="5.33389" height="9.33282" alt="" /><img src="assets/music/skip.svg" width="5.33389" height="9.33282" alt="" />
+              </button>
+              <button class="player__play" type="button" aria-label="Play">
+                <img class="player__icon player__icon--play" src="assets/music/play.svg" width="16.9157" height="16.9157" alt="" />
+                <img class="player__icon player__icon--pause" src="assets/music/pause.svg" width="16.9157" height="16.9157" alt="" />
+              </button>
+              <button class="player__skip" type="button" aria-label="Next song">
+                <img src="assets/music/skip.svg" width="5.33389" height="9.33282" alt="" /><img src="assets/music/skip.svg" width="5.33389" height="9.33282" alt="" />
+              </button>
+            </div>
+          </div>
+          <audio preload="none"></audio>
+        </div>
+
       <ul class="socials">
         <li><a class="link" href="https://www.linkedin.com/in/anandhu-suresh-4736b1203/" target="_blank" rel="noopener">LinkedIn<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
         <li><a class="link" href="https://www.behance.net/anandhus" target="_blank" rel="noopener">Behance<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
         <li><a class="link" href="https://dribbble.com/anandhu_suresh" target="_blank" rel="noopener">Dribbble<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
       </ul>
+      </div>
     </aside>
 
     <main class="work">
@@ -101,6 +133,19 @@
       <!-- Case studies -->
       <section class="cases" id="case-studies" role="tabpanel" aria-labelledby="tab-case-studies">
         <h2 class="visually-hidden">Case studies</h2>
+
+        <article class="case case--bloom reveal">
+          <a class="case__media case__media--bloom" href="case-bloom.html" data-lock="bloom-lock">
+            <img src="assets/images/bloom.webp" width="716" height="560" alt="Bloom app welcome screen with a 3D rupee sign, on a yellow Bloom card" loading="lazy" />
+          </a>
+          <ul class="tags">
+            <li>Fintech</li>
+            <li>UX case study</li>
+          </ul>
+          <h3 class="case__title">Building experience for bloom, <br />an investing app for NRIs.</h3>
+          <p class="case__desc">Indian mutual funds for first time investors, wherever in the world they live. I designed brand, the ui to the shipped build.</p>
+          <a class="btn" href="case-bloom.html" data-lock="bloom-lock">read case study</a>
+        </article>
 
         <article class="case case--debt reveal">
           <a class="case__media" href="case-debt-collections.html">
@@ -167,8 +212,46 @@
 
   </div>
 
+  <!-- Bloom case study lock (Figma 1689:28746). main.js opens it from any
+       [data-lock] link; the right code sends you on, a wrong one shakes. -->
+  <dialog class="lock" id="bloom-lock" aria-labelledby="lock-title">
+    <form class="lock__card" method="dialog" novalidate>
+      <div class="lock__head">
+        <div class="lock__case">
+          <img class="lock__thumb" src="assets/images/bloom.webp" width="716" height="560" alt="" />
+          <p class="lock__name">Building experience for bloom,<br />an investing app for NRIs.</p>
+        </div>
+        <span class="lock__tag">NDA protected</span>
+      </div>
+      <div class="lock__panel">
+        <h2 class="lock__title" id="lock-title">Please enter the code to unlock this case study</h2>
+        <div class="lock__code" role="group" aria-label="4 digit code">
+          <input class="lock__digit" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="one-time-code" placeholder="X" aria-label="Digit 1" />
+          <input class="lock__digit" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" placeholder="X" aria-label="Digit 2" />
+          <span class="lock__dash" aria-hidden="true">-</span>
+          <input class="lock__digit" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" placeholder="X" aria-label="Digit 3" />
+          <input class="lock__digit" type="text" inputmode="numeric" pattern="[0-9]" maxlength="1" autocomplete="off" placeholder="X" aria-label="Digit 4" />
+        </div>
+        <button class="lock__btn" type="submit">
+          <span class="lock__label">unlock case study</span>
+          <img class="lock__icon lock__icon--ok" src="assets/icons/lock-success.svg" width="16.4991" height="16.4991" alt="" />
+          <img class="lock__icon lock__icon--no" src="assets/icons/lock-error.svg" width="11.4994" height="11.4994" alt="" />
+        </button>
+        <p class="visually-hidden" aria-live="assertive" data-lock-status></p>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Download my CV: fixed top right on every page; main.js turns it into a tick once the file is sent to download -->
+  <a class="cv-float" href="assets/cv/anandhu-suresh-cv.pdf" download="Anandhu-Suresh-CV.pdf" data-cv>
+    <span class="cv-float__label">Download my cv<span class="cv-float__icon"><img src="assets/icons/cv-download.svg" width="11.7505" height="10.5838" alt="" /></span></span>
+    <span class="cv-float__done" aria-hidden="true"><img src="assets/icons/cv-done.svg" width="11.9244" height="11.9244" alt="" /></span>
+    <span class="visually-hidden" data-cv-status aria-live="polite"></span>
+  </a>
+
   <script src="sound.js"></script>
   <script src="main.js"></script>
   <script src="activity-board.js"></script>
+  <script src="music.js"></script>
 </body>
 </html>

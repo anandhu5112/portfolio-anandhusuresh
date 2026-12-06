@@ -303,6 +303,188 @@
     update();
   }
 
+  // Download my CV ([data-cv]): fetch the file first, hand it to the browser
+  // to save, and only then turn the button into a tick. If the file can't be
+  // fetched nothing changes. The tick is remembered for the visit (all pages).
+  const cv = document.querySelector('[data-cv]');
+  if (cv) {
+    const KEY = 'cv-downloaded';
+    const status = cv.querySelector('[data-cv-status]');
+    const markDone = (announce) => {
+      cv.classList.add('is-done');
+      cv.setAttribute('aria-label', 'CV downloaded. Download again');
+      if (announce && status) status.textContent = 'CV downloaded';
+    };
+    try { if (sessionStorage.getItem(KEY)) markDone(false); } catch (e) { /* storage blocked */ }
+
+    let busy = false;
+    cv.addEventListener('click', async (e) => {
+      if (!window.fetch || !URL.createObjectURL) return;   // let the plain link download it
+      e.preventDefault();
+      if (busy) return;
+      busy = true;
+      cv.classList.add('is-busy');
+      try {
+        const res = await fetch(cv.href);
+        if (!res.ok) throw new Error(`CV ${res.status}`);
+        const url = URL.createObjectURL(await res.blob());
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = cv.getAttribute('download') || 'cv.pdf';
+        document.body.append(a);
+        a.click();                                           // sent to download
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+        markDone(true);
+        try { sessionStorage.setItem(KEY, '1'); } catch (err) { /* storage blocked */ }
+      } catch (err) {
+        console.warn('CV download failed', err);
+      } finally {
+        busy = false;
+        cv.classList.remove('is-busy');
+      }
+    });
+  }
+
+  // Case study lock: [data-lock="<dialog id>"] links open a 4 digit code
+  // popup. Right code → green tick, success sound, then on to the case study.
+  // Wrong code → red cross, error sound, shake, cleared for another go.
+  // Unlocking is remembered for the visit (case-bloom.html checks it too).
+  // Note: this keeps casual visitors out; it is not real security.
+  const lock = document.getElementById('bloom-lock');
+  if (lock && lock.showModal) {
+    const CODE = '2255';
+    const KEY = 'case-unlock:bloom';
+    const form = lock.querySelector('form');
+    const digits = [...lock.querySelectorAll('.lock__digit')];
+    const status = lock.querySelector('[data-lock-status]');
+    const sound = (name) => window.portfolioSound && window.portfolioSound(name);
+    let dest = 'case-bloom.html';
+    let settled = false;   // a result is showing; ignore input until reset
+
+    const unlocked = () => { try { return !!sessionStorage.getItem(KEY); } catch (e) { return false; } };
+    const reset = () => {
+      settled = false;
+      lock.classList.remove('is-success', 'is-error');
+      digits.forEach((d) => { d.value = ''; d.disabled = false; });
+      status.textContent = '';
+    };
+    const open = (href) => {
+      dest = href || dest;
+      reset();
+      lock.showModal();
+      digits[0].focus();
+    };
+
+    document.querySelectorAll('[data-lock="bloom-lock"]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        if (unlocked()) return;            // already unlocked this visit
+        e.preventDefault();
+        open(a.href);
+      });
+    });
+    // sent back here from the locked page itself
+    if (new URLSearchParams(location.search).get('unlock') === 'bloom' && !unlocked()) open();
+
+    const check = () => {
+      if (settled) return;
+      const code = digits.map((d) => d.value).join('');
+      if (code.length < digits.length) {
+        (digits.find((d) => !d.value) || digits[0]).focus();
+        return;
+      }
+      settled = true;
+      if (code === CODE) {
+        lock.classList.add('is-success');
+        digits.forEach((d) => { d.disabled = true; });
+        status.textContent = 'Code accepted. Opening the case study.';
+        sound('success');
+        try { sessionStorage.setItem(KEY, '1'); } catch (e) { /* not remembered */ }
+        setTimeout(() => { location.href = dest; }, 800);
+      } else {
+        lock.classList.remove('is-error');
+        void lock.offsetWidth;             // restart the shake
+        lock.classList.add('is-error');
+        status.textContent = 'Wrong code. Try again.';
+        sound('error');
+        setTimeout(() => { reset(); digits[0].focus(); }, 1200);
+      }
+    };
+
+    form.addEventListener('submit', (e) => { e.preventDefault(); check(); });
+
+    digits.forEach((d, i) => {
+      d.addEventListener('input', () => {
+        const v = d.value.replace(/\D/g, '');
+        d.value = v.slice(-1);
+        if (!d.value) return;
+        if (i < digits.length - 1) digits[i + 1].focus();
+        else check();                      // fourth digit in: try it
+      });
+      d.addEventListener('keydown', (e) => {
+        if (e.key === 'Backspace' && !d.value && i > 0) {
+          digits[i - 1].value = '';
+          digits[i - 1].focus();
+          e.preventDefault();
+        } else if (e.key === 'ArrowLeft' && i > 0) {
+          digits[i - 1].focus();
+        } else if (e.key === 'ArrowRight' && i < digits.length - 1) {
+          digits[i + 1].focus();
+        }
+      });
+      d.addEventListener('paste', (e) => {
+        const text = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '');
+        if (!text) return;
+        e.preventDefault();
+        digits.forEach((box, j) => { if (j >= i) box.value = text[j - i] || box.value; });
+        const next = digits.find((box) => !box.value);
+        if (next) next.focus(); else check();
+      });
+      d.addEventListener('focus', () => d.select());
+    });
+
+    // click on the blurred page closes it
+    lock.addEventListener('click', (e) => { if (e.target === lock && !lock.classList.contains('is-success')) lock.close(); });
+    lock.addEventListener('close', reset);
+  }
+
+  // Back button that follows the scroll ([data-back-float]): once the page's
+  // own back button passes the top, a glass copy pins at the same spot. Both
+  // dissolve near the bottom of the page (or once the end back button shows).
+  const ownBack = document.querySelector('[data-back-float]');
+  if (ownBack) {
+    const fl = document.createElement('nav');
+    fl.className = 'back-float is-hidden';
+    fl.setAttribute('aria-label', 'Back');
+    const copy = ownBack.cloneNode(true);     // back pill + speaker toggle
+    copy.removeAttribute('data-back-float');
+    [copy, ...copy.querySelectorAll('*')].forEach((el) =>
+      el.classList.remove('back-pill--light', 'sound-toggle--light'));
+    fl.append(copy);
+    fl.inert = true;
+    document.body.append(fl);
+
+    const endBtn = document.querySelector('.cs-back--end');
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const r = ownBack.getBoundingClientRect();
+      const doc = document.documentElement;
+      const atEnd = (endBtn && endBtn.getBoundingClientRect().top < innerHeight) ||
+        scrollY + innerHeight >= doc.scrollHeight - 120;
+      const show = r.top < 16 && !atEnd;
+      fl.style.left = `${Math.round(r.left)}px`;
+      fl.classList.toggle('is-hidden', !show);
+      fl.inert = !show;
+      // a back button that stays on screen (pinned sidebar) dissolves too
+      ownBack.classList.toggle('is-dissolved', atEnd && scrollY > 0);
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    update();
+  }
+
   // Before / after comparison slider
   document.querySelectorAll('.compare__stage').forEach((stage) => {
     const range = stage.querySelector('.compare__range');

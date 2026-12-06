@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bloom, an investing app for NRIs — Anandhu Suresh</title>
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/favicon-192.png" />
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
+  <meta name="description" content="Case study: building Bloom, an app that helps Indians living abroad invest in Indian mutual funds, from the brand to the shipped build." />
+
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Locked case study: without this visit's unlock, go back and ask for the code -->
+  <script>
+    try { if (!sessionStorage.getItem('case-unlock:bloom')) location.replace('index.html?unlock=bloom#case-studies'); } catch (e) {}
+  </script>
+</head>
+<body class="theme-bloom">
+  <!-- Bloom case study (Figma "Desh - Landing V2", 1682:28179) -->
+  <main class="bl">
+
+    <!-- Hero -->
+    <header class="bl-hero">
+      <div class="bl-hero__card">
+        <img class="bl-hero__sky" src="assets/case-bloom/hero-sky.webp" width="2000" height="1160" alt="" />
+        <img class="bl-hero__hills" src="assets/case-bloom/hero-hills.webp" width="3200" height="1793" alt="" />
+        <div class="bl-wrap bl-hero__text">
+          <div class="cs-top-actions" data-back-float>
+            <a class="back-pill back-pill--light" href="index.html#case-studies">go back</a>
+            <button class="sound-toggle sound-toggle--light" type="button" aria-pressed="true" aria-label="Sound" title="Turn sound off">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                <!-- 14px icon: stroke 2.1429 of 24 units = 1.25px -->
+                <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1429" fill="none">
+                  <path class="sound-toggle__waves" d="M17 14a2.9 2.9 0 0 0 .74-.917c.172-.344.26-.711.26-1.083 0-.371-.088-.74-.26-1.082A2.9 2.9 0 0 0 17 10m1 9c.786-.38 1.5-.939 2.102-1.642a7.8 7.8 0 0 0 1.405-2.458c.325-.92.493-1.905.493-2.9s-.168-1.98-.493-2.9a7.8 7.8 0 0 0-1.405-2.457A6.5 6.5 0 0 0 18 5" />
+                  <path d="M14 5.088v13.825c0 1.71-1.934 2.706-3.326 1.711L7.86 18.615a4.9 4.9 0 0 0-1.898-.822A4.93 4.93 0 0 1 2 12.959v-1.918a4.93 4.93 0 0 1 3.963-4.833 4.9 4.9 0 0 0 1.898-.823l2.813-2.009c1.392-.994 3.326 0 3.326 1.712Z" />
+                  <path class="sound-toggle__slash" d="M3 3l18 18" />
+                </g>
+              </svg>
+            </button>
+          </div>
+          <img class="bl-hero__logo" src="assets/case-bloom/bloom-logo.svg" width="114.447" height="32" alt="Bloom" />
+          <h1 class="bl-hero__title">Building experience for bloom, an investing app for NRIs.</h1>
+          <p class="bl-hero__intro">Indian mutual funds for first time investors, wherever in the world they live. <strong>I was the only designer, for the brand to the shipped build.</strong></p>
+        </div>
+      </div>
+    </header>
+
+    <!-- The problem -->
+    <section class="bl-sec bl-problem" aria-labelledby="bl-problem">
+      <div class="bl-wrap bl-copy">
+        <div class="bl-head">
+          <h2 class="bl-lead" id="bl-problem">Bloom lets Indians living abroad invest in Indian mutual funds.</h2>
+          <p>Most of the people who come to it have never owned one.</p>
+        </div>
+        <p class="bl-underline">It started in a comments section. Our founder runs a personal finance page and the same question kept arriving under his videos: <em>I live in Dubai, how do I invest back home?</em></p>
+        <figure class="bl-problem__comments reveal">
+          <img src="assets/case-bloom/comments.webp" width="720" height="1092" loading="lazy" alt="YouTube comments under a personal finance video, with viewers in the Gulf asking how to invest in India from abroad" />
+        </figure>
+        <p>Two things made that hard to answer. Opening an NRI account meant heavy data entry, a pile of documents and a week of waiting while a branch in India checked them by hand. And nine in ten of the people asking did not know what an SIP was. The question under the question was never <em>how do I open an account</em>. It was <em>which one do I buy</em>.</p>
+        <img class="bl-phone bl-problem__phone reveal" src="assets/case-bloom/problem-phone.webp" width="600" height="1251" loading="lazy" alt="Bloom welcome screen: a 3D rupee sign above the line Build your NRI wealth back in India" />
+      </div>
+    </section>
+
+    <!-- The solution -->
+    <!-- bloom.js pins [data-pin] sections and turns vertical scroll into
+         sideways movement of the .bl-track; without JS the strip scrolls on its own -->
+    <section class="bl-sec bl-solution" data-pin aria-labelledby="bl-solution">
+      <div class="bl-pin">
+      <div class="bl-wrap bl-copy">
+        <div class="bl-head">
+          <h2 class="bl-title" id="bl-solution">The solution</h2>
+          <p>An app that tells a beginner what to buy, and asks for paperwork only once they want it.</p>
+        </div>
+        <p>Sign up takes two fields. Five guided questions turn a goal into a plan: four funds, the amounts, the split, and what the money could become over five and ten years. KYC comes at the end, once there is something worth signing up for. An advisor sits one tap away on every screen, because in the manual year it was almost always a conversation that turned a curious person into an investor.</p>
+      </div>
+      <ul class="bl-strip bl-track" tabindex="0" aria-label="Bloom app screens, from welcome to plan">
+        <li><img class="bl-phone" src="assets/case-bloom/solution-01-landing.webp" width="600" height="1251" decoding="async" alt="Welcome: Build your NRI wealth back in India, with a sunrise over hills" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-02-flags.webp" width="600" height="1251" decoding="async" alt="Invest in India, from wherever you live, over a cloud of country flags" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-03-country.webp" width="600" height="1251" decoding="async" alt="Where are you currently living abroad? with the UAE selected" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-04-whatsapp.webp" width="600" height="1251" decoding="async" alt="Register with your WhatsApp number" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-05-otp.webp" width="600" height="1251" decoding="async" alt="Enter the 6 digit code sent to your WhatsApp" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-06-find-funds.webp" width="600" height="1251" decoding="async" alt="Find the best funds to grow your NRI wealth, with Find me funds and I'll explore homescreen buttons" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-07-goal.webp" width="600" height="1251" decoding="async" alt="What are you investing for? with Building house selected" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-08-age.webp" width="600" height="1251" decoding="async" alt="What is your age? set to 26" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-09-risk.webp" width="600" height="1251" decoding="async" alt="How much risk can you take? set to medium risk, medium returns" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-10-term.webp" width="600" height="1251" decoding="async" alt="How long will you invest? with 3 to 5, 5 to 10 and 10 plus years" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-11-amount.webp" width="600" height="1251" decoding="async" alt="How much can you invest? set to 1,00,000 rupees on a dial" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-12-amount-keypad.webp" width="600" height="1251" decoding="async" alt="The same amount entered on a keypad" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-13-funds-orbit.webp" width="600" height="1251" decoding="async" alt="Fund logos orbiting while the plan is prepared" /></li>
+        <li><img class="bl-phone" src="assets/case-bloom/solution-14-plan.webp" width="600" height="1251" decoding="async" alt="You will be investing 35,000 rupees across 4 funds, with the fund list and split" /></li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- The craft -->
+    <section class="bl-sec bl-craft" data-pin aria-labelledby="bl-craft">
+      <div class="bl-pin">
+      <div class="bl-wrap bl-copy">
+        <h2 class="bl-title" id="bl-craft">The Craft</h2>
+        <div class="bl-paras">
+          <p>Nobody we designed for had used an investing app. The ones they had heard of felt built for traders: dense, jargon-heavy, a wall of red and green. Wrong first impression for someone asking whether their money is safe with you.</p>
+          <p>So I went the other way. Hills, sky, a sunrise, water. Growing money is a slow thing and the visuals say so before any copy does. I shipped the landing page first to set the tone, then carried it into the app.</p>
+        </div>
+      </div>
+      <div class="bl-craft__row bl-track">
+        <img class="bl-craft__phone" src="assets/case-bloom/craft-global-mobile.webp" width="400" height="871" decoding="async" alt="Mobile landing page: Invest like a true global citizen" />
+        <img class="bl-craft__wide" src="assets/case-bloom/craft-global-desktop.webp" width="1200" height="688" decoding="async" alt="Desktop landing page: Invest like a true global citizen, over green hills and water" />
+        <img class="bl-craft__flower" src="assets/case-bloom/craft-flower.webp" width="1100" height="992" decoding="async" alt="Black banner: Build your wealth with time, beside a white flower and a growth chart" />
+        <img class="bl-craft__phone" src="assets/case-bloom/craft-distance-mobile.webp" width="400" height="871" decoding="async" alt="Mobile landing page: Distance shouldn't slow your money down, under a yellow sun" />
+        <img class="bl-craft__wide" src="assets/case-bloom/craft-distance-desktop.webp" width="1200" height="688" decoding="async" alt="Desktop landing page: Distance shouldn't slow your money down" />
+      </div>
+      </div>
+    </section>
+
+    <!-- The decisions -->
+    <section class="bl-sec bl-decisions" aria-labelledby="bl-decisions">
+      <div class="bl-wrap bl-copy">
+        <h2 class="bl-title" id="bl-decisions">The decisions</h2>
+        <p>Five calls shaped the product. They look like separate problems. Underneath they are one: someone who has never invested is about to send money across a border to people they have never met, and every screen either earns that or spends it.</p>
+      </div>
+
+      <ol class="bl-calls">
+        <li class="bl-call">
+          <div class="bl-wrap bl-copy">
+            <h3 class="bl-call__head"><span class="bl-call__num">1</span>Ask for KYC last, not first</h3>
+            <p>KYC is five steps plus a third party verification screen. I could not shorten it, so I moved it. Sign up now takes a WhatsApp number and an email, which is all compliance needs to begin. Someone who has just seen four funds and what their money could become has a reason to sit through paperwork. Someone asked for a PAN card on screen three does not.</p>
+          </div>
+          <div class="bl-row reveal">
+            <div class="bl-row__inner">
+              <img class="bl-phone" src="assets/case-bloom/solution-04-whatsapp.webp" width="600" height="1251" loading="lazy" alt="Sign up asks only for a WhatsApp number" />
+              <img class="bl-phone" src="assets/case-bloom/solution-05-otp.webp" width="600" height="1251" loading="lazy" alt="A 6 digit code sent to WhatsApp confirms it" />
+            </div>
+          </div>
+        </li>
+
+        <li class="bl-call bl-call--doors">
+          <div class="bl-wrap bl-copy">
+            <h3 class="bl-call__head"><span class="bl-call__num">2</span>Give people two doors</h3>
+            <p>Someone in testing asked <em>"I want to see the home screen first. What if I don't want to do all this?"</em>, so I gave the app two doors. <strong>Find me funds</strong> runs the goal flow and ends on a plan. <strong>I'll explore homescreen</strong> lets them wander, with a human help card parked on the home screen. Not everyone is ready to decide, and the second door means they do not have to leave to think about it.</p>
+          </div>
+          <div class="bl-row reveal">
+            <div class="bl-row__inner">
+              <img class="bl-phone" src="assets/case-bloom/solution-06-find-funds.webp" width="600" height="1251" loading="lazy" alt="Two doors: Find me funds, or I'll explore homescreen" />
+              <div class="bl-doors__cards">
+                <img class="bl-doors__advisory" src="assets/case-bloom/doors-advisory.webp" width="500" height="152" loading="lazy" alt="Get Personal Human Advisory card with a Book a call button" />
+                <img class="bl-doors__recs" src="assets/case-bloom/doors-recommendations.webp" width="560" height="532" loading="lazy" alt="Get personalised recommendations and advice to reach your goal, with a Book a call button" />
+              </div>
+              <img class="bl-phone" src="assets/case-bloom/doors-home.webp" width="600" height="1251" loading="lazy" alt="Home screen: Home is where your money should grow, with popular funds among NRIs" />
+            </div>
+          </div>
+        </li>
+
+        <li class="bl-call">
+          <div class="bl-wrap bl-copy">
+            <h3 class="bl-call__head"><span class="bl-call__num">3</span>Make the form have an opinion</h3>
+            <p>Version one asked four questions and attached an opinion to none of them. Testing killed it: <em>"Is it true that I'll get my money back in 5 years?"</em></p>
+            <p><em>"When do you want the money back?"</em> reads like a maturity date. My copy was promising something nobody can promise. The rebuild has one more question, not fewer, and every step now recommends: risk opens at a level matched to the age, and the horizon that actually reaches the goal is pushed forward. If the answers cannot reach the goal, the flow says so before any fund appears.</p>
+          </div>
+          <div class="bl-row reveal">
+            <div class="bl-row__inner">
+              <img class="bl-phone" src="assets/case-bloom/solution-08-age.webp" width="600" height="1251" loading="lazy" alt="What is your age? set to 26" />
+              <img class="bl-phone" src="assets/case-bloom/solution-09-risk.webp" width="600" height="1251" loading="lazy" alt="How much risk can you take? opens on medium risk, medium returns" />
+              <img class="bl-phone" src="assets/case-bloom/solution-10-term.webp" width="600" height="1251" loading="lazy" alt="How long will you invest? with 3 to 5, 5 to 10 and 10 plus years" />
+              <img class="bl-phone" src="assets/case-bloom/solution-11-amount.webp" width="600" height="1251" loading="lazy" alt="How much can you invest? set to 1,00,000 rupees" />
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Where it stands (page end, over the hills) -->
+    <section class="bl-sec bl-stands" aria-labelledby="bl-stands">
+      <div class="bl-wrap bl-copy">
+        <h2 class="bl-display" id="bl-stands">Where it stands</h2>
+        <p>Phase one ships next month: existing customers log in and see what they hold. Buying in the app follows. No in app conversion numbers yet, and I would rather say that than dress up the manual ones.</p>
+        <p>Four numbers go on the dashboard in week one: KYC completion split by route, drop off through the goal flow, how many explorers come back to KYC, and advisor calls that become a first investment. If the first one does not move, the sequencing bet was wrong and KYC belongs somewhere else.</p>
+      </div>
+      <img class="bl-stands__phone reveal" src="assets/case-bloom/stands-home-scroll.webp" width="600" height="1959" loading="lazy" alt="The full Bloom home screen: Home is where your money should grow, popular funds among NRIs, and mutual fund buckets for NRIs" />
+      <img class="bl-stands__hills" src="assets/case-bloom/hero-hills.webp" width="3200" height="1793" loading="lazy" alt="" />
+      <!-- End back button: sits on the water; the floating one hides once it shows -->
+      <nav class="cs-back cs-back--end bl-end-back" aria-label="Back">
+        <a class="back-pill" href="index.html#case-studies">go back</a>
+      </nav>
+    </section>
+
+  </main>
+
+
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+  <script src="music.js"></script>
+  <script src="bloom.js"></script>
+</body>
+</html>

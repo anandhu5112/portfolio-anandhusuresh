@@ -67,6 +67,23 @@
       wood(t, f, 0.09, 0.09);
       partial(t, f * 2.01, 0.02, 0.2, { attack: 0.002 }); // chime tail
     },
+    // right code: two bright notes rising a fifth, with a bell tail
+    success() {
+      const t = audio().currentTime;
+      const a = hz(84), b = hz(91);
+      partial(t, a, 0.14, 0.16);
+      partial(t + 0.09, b, 0.16, 0.32);
+      partial(t + 0.09, b * 2, 0.025, 0.4, { attack: 0.002 });
+      wood(t, a, 0.06, 0.06);
+    },
+    // wrong code: two low notes stepping down, dull and short
+    error() {
+      const t = audio().currentTime;
+      const a = hz(52), b = hz(48);
+      partial(t, a, 0.2, 0.12, { glideTo: a * 0.97 });
+      partial(t + 0.11, b, 0.22, 0.2, { glideTo: b * 0.94 });
+      wood(t, hz(64), 0.08, 0.07);
+    },
   };
 
   // controls that are already "where you are" stay silent
@@ -82,6 +99,8 @@
     if (!enabled || reduce.matches) return;
     try { sounds[name](); } catch { /* audio unavailable: stay silent */ }
   };
+  // other scripts can play a named sound (e.g. the case study lock)
+  window.portfolioSound = play;
 
   // sound toggle in the nav: pressing it handles its own sound below
   const TOGGLE = '.sound-toggle';
@@ -99,12 +118,16 @@
     try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch { /* not remembered */ }
     render();
     play('press'); // confirms "on"; silent when turning off
+    // the music player listens: off pauses the music, on resumes it
+    document.dispatchEvent(new CustomEvent('portfolio:sound', { detail: { enabled: on } }));
   };
+  window.portfolioSoundOn = () => enabled;
+  window.portfolioSetSound = (on) => { if (on !== enabled) setEnabled(on); };
 
   const init = () => {
     render();
-    document.querySelectorAll(TOGGLE).forEach((b) =>
-      b.addEventListener('click', () => setEnabled(!enabled)));
+    // one listener for every toggle, including the floating copy by "go back"
+    document.addEventListener('click', (e) => { if (isToggle(e.target)) setEnabled(!enabled); });
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
