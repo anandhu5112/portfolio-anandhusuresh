@@ -2331,16 +2331,16 @@ html.lb-open { overflow: hidden; }
 .ab__months span { grid-row: 1; white-space: nowrap; }
 
 .ab__body { display: grid; grid-template-columns: 34px minmax(0, 1fr); }
-.ab__days {
+.ab__days {                           /* stretches to the grid's height so labels sit on their rows */
   display: grid;
-  grid-template-rows: repeat(7, var(--ab-cell));
+  grid-template-rows: repeat(7, minmax(0, 1fr));
   row-gap: var(--ab-gap);
   color: #6f6c63;
 }
-.ab__days span { line-height: var(--ab-cell); }
+.ab__days span { align-self: center; line-height: 1; }
 
 .ab__grid {
-  grid-template-rows: repeat(7, var(--ab-cell));
+  grid-template-rows: repeat(7, auto);
   grid-auto-flow: column;             /* fill column by column: week by week */
   row-gap: var(--ab-gap);
   cursor: default;
@@ -2348,7 +2348,7 @@ html.lb-open { overflow: hidden; }
 
 .ab__cell {
   display: block;
-  height: var(--ab-cell);
+  aspect-ratio: 1;                    /* always square: height follows the column width */
   border-radius: 3px;
   background: var(--ab-l0);
   transition: background-color .35s ease;
@@ -2372,7 +2372,7 @@ html.lb-open { overflow: hidden; }
   color: #6f6c63;
 }
 .ab__legend { display: inline-flex; align-items: center; gap: 4px; }
-.ab__legend .ab__cell { width: 13px; }
+.ab__legend .ab__cell { width: var(--ab-cell); }
 .ab__legend .ab__cell:first-of-type { margin-left: 4px; }
 .ab__legend .ab__cell:last-of-type { margin-right: 4px; }
 
@@ -2424,7 +2424,7 @@ html.lb-open { overflow: hidden; }
 
 /* Type */
 .bento__title {
-  font-size: 38px;
+  font-size: clamp(28px, 9vw, 38px);   /* ~34px on a 375px phone: four phrase-sized lines */
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.045em;
@@ -2451,6 +2451,7 @@ html.lb-open { overflow: hidden; }
 .bento__hero { display: grid; gap: 16px; width: 100%; }   /* same 1120px width as the cards below */
 .bento__intro { gap: 24px; }
 .bento__title { text-wrap: balance; }
+.nowrap { white-space: nowrap; }      /* keeps a phrase on one line, e.g. "Excel sheets" */
 .bento__facts { margin-top: 8px; }
 .bento__media { aspect-ratio: 738 / 348; }
 .bento__media img { width: 100%; height: 100%; object-fit: cover; }
