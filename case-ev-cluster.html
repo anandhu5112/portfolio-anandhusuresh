@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EV instrument cluster UI — Anandhu Suresh</title>
+  <meta name="description" content="Visual case study: a futuristic instrument cluster UI for an EV scooter, designed for clarity, control and performance." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page page--about page--case">
+
+    <!-- Sidebar (pinned on desktop) -->
+    <aside class="intro cs-side">
+      <div class="intro__top">
+        <a class="back-pill" href="index.html#case-studies">
+          <img class="back-pill__icon" src="assets/icons/chevron-right.svg" width="16" height="16" alt="" />
+          go back
+        </a>
+        <h1 class="cs-side__title">Smart, Intuitive UI for Next Gen <br />EV Clusters</h1>
+        <p class="cs-side__desc">Designed for Clarity, Control &amp; Performance.</p>
+      </div>
+
+      <div class="next-case next-case--side">
+        <p class="next-case__title">A unified, role based platform <br />for efficient debt collections.</p>
+        <p class="next-case__desc">Story of creating a role based, industry ready debt collections platform for lenders, agencies, and agents. in just 3 months.</p>
+        <a class="next-btn" href="case-debt-collections.html">read next case study <img src="assets/icons/chevron-right.svg" width="16" height="16" alt="" /></a>
+      </div>
+    </aside>
+
+    <main class="cs cs--visual">
+
+      <!-- Hero artwork -->
+      <figure class="ev-hero">
+        <div class="ev-hero__art" aria-hidden="true">
+          <img class="ev-hero__grid-v" src="assets/case-ev/hero-grid-v.svg" alt="" />
+          <img class="ev-hero__grid-h" src="assets/case-ev/hero-grid-h.svg" alt="" />
+          <img class="ev-hero__glow" src="assets/case-ev/hero-glow.svg" alt="" />
+        </div>
+        <figcaption class="ev-hero__text">
+          <span class="ev-hero__title">Instrument cluster UI</span>
+          <span class="ev-hero__sub">Designed for Clarity, Control &amp; Performance</span>
+        </figcaption>
+      </figure>
+
+      <section class="cs-sec">
+        <h2 class="cs-title">Overview</h2>
+        <p class="cs-lead">The goal was to create a high clarity, futuristic interface that enhances readability and driving experience through smart color use and minimal layouts.</p>
+      </section>
+
+      <!-- Wireframe -->
+      <figure class="ev-fig reveal">
+        <figcaption class="ev-cap">Wireframe</figcaption>
+        <div class="ev-wire">
+          <img src="assets/case-ev/wireframe.png" width="3011" height="2074" loading="lazy" alt="Hand-drawn wireframe of the cluster: speed in the centre, trip and battery on top, motor status and drive mode at the bottom" />
+        </div>
+      </figure>
+
+      <!-- Colors -->
+      <section class="cs-sec">
+        <h2 class="cs-title">Colors</h2>
+        <div class="ev-colors reveal">
+          <div class="swatches">
+            <span style="--c:#0223fa"><i>#0223FA</i></span>
+            <span style="--c:#00abf7"><i>#00ABF7</i></span>
+            <span style="--c:#08fefb" class="is-light"><i>#08FEFB</i></span>
+            <span style="--c:#f53302"><i>#F53302</i></span>
+            <span style="--c:#f55302"><i>#F55302</i></span>
+            <span style="--c:#ff9f14" class="is-light"><i>#FF9F14</i></span>
+          </div>
+          <ul class="cs-list">
+            <li>The warmth of orange contrasts with the coolness of blue, making mode switching intuitive.</li>
+            <li>Riders instinctively associate orange with speed and blue with efficiency, making the UI more user-friendly.</li>
+          </ul>
+        </div>
+        <div class="ev-colors reveal">
+          <div class="swatches swatches--one-row">
+            <span style="--c:#00c408"><i>#00C408</i></span>
+            <span style="--c:#17e15a" class="is-light"><i>#17E15A</i></span>
+            <span style="--c:#2bfc71" class="is-light"><i>#2BFC71</i></span>
+          </div>
+          <ul class="cs-list">
+            <li>Universally recognized for "Go" &amp; safe operation.</li>
+            <li>Green contrasts well against both orange (sports mode) and blue (eco mode) without being overly aggressive or alarming.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Typography -->
+      <section class="cs-sec">
+        <h2 class="cs-title">Typography</h2>
+        <div class="ev-type reveal">
+          <div class="ev-type__specimen">
+            <span class="ev-type__name">Saira</span>
+            <span class="ev-type__source">Google Fonts</span>
+          </div>
+          <p class="ev-type__why">Saira is a strong choice because it is modern, readable, and versatile, making the EV scooter cluster UI look sleek, high-tech, and functional.</p>
+          <ul class="ev-type__traits">
+            <li>High Readability &amp; Clarity</li>
+            <li>Modern &amp; Futuristic Aesthetic</li>
+            <li>Works Well with Different UI Elements</li>
+            <li>Consistency Across Eco &amp; Sport Modes</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sport mode -->
+      <figure class="ev-fig reveal">
+        <figcaption class="ev-cap"><strong>Homescreen</strong> / Sports mode</figcaption>
+        <div class="ev-stage">
+          <img class="ev-stage__grid-v" src="assets/case-ev/stage-grid-v.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__grid-h" src="assets/case-ev/stage-grid-h.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__screen" src="assets/case-ev/screen-sport.png" width="1280" height="960" loading="lazy" alt="Sports mode homescreen: 120 MPH in the centre framed by glowing orange speed lines, trip and range below" />
+        </div>
+      </figure>
+      <ul class="cs-list ev-notes">
+        <li>Orange, indicates speed, acceleration, performance and excitement for riders.</li>
+        <li>Bright oranges ensure clarity, even in daylight conditions, keeping critical info easily readable.</li>
+      </ul>
+
+      <figure class="ev-mock ev-mock--sport reveal">
+        <div class="ev-mock__glow" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <img class="ev-mock__img" src="assets/case-ev/mockup-sport.png" width="1024" height="576" loading="lazy" alt="Sports mode cluster mounted on the scooter handlebar" />
+      </figure>
+
+      <!-- Eco mode -->
+      <figure class="ev-fig reveal">
+        <figcaption class="ev-cap"><strong>Homescreen</strong> / Eco mode</figcaption>
+        <div class="ev-stage">
+          <img class="ev-stage__grid-v" src="assets/case-ev/stage-grid-v.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__grid-h" src="assets/case-ev/stage-grid-h.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__screen" src="assets/case-ev/screen-eco.png" width="2560" height="1920" loading="lazy" alt="Eco mode homescreen: the same layout in cool blue speed lines" />
+        </div>
+      </figure>
+      <ul class="cs-list ev-notes">
+        <li>Cool blues convey modernity and advanced engineering, enhancing the futuristic appeal of the UI.</li>
+        <li>A relaxed color for riders who prioritize efficiency and extended range over speed.</li>
+      </ul>
+
+      <figure class="ev-mock ev-mock--eco reveal">
+        <div class="ev-mock__glow" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <img class="ev-mock__img" src="assets/case-ev/mockup-eco.png" width="1280" height="720" loading="lazy" alt="Eco mode cluster mounted on the scooter handlebar" />
+      </figure>
+
+      <!-- Riding modes -->
+      <section class="cs-sec">
+        <h2 class="cs-title">Riding modes</h2>
+        <ul class="ev-modes">
+          <li class="reveal"><span class="ev-cap">Sport mode</span><img src="assets/case-ev/mode-sport.png" width="1280" height="961" loading="lazy" alt="Sport mode in orange" /></li>
+          <li class="reveal"><span class="ev-cap">Sport+ mode</span><img src="assets/case-ev/mode-sport-plus.png" width="2560" height="1921" loading="lazy" alt="Sport+ mode in red" /></li>
+          <li class="reveal"><span class="ev-cap">Cruise mode</span><img src="assets/case-ev/mode-cruise.png" width="2560" height="1921" loading="lazy" alt="Cruise mode in blue with a cruise mode activated message" /></li>
+          <li class="reveal"><span class="ev-cap">Eco mode - 01</span><img src="assets/case-ev/mode-eco.png" width="2560" height="1921" loading="lazy" alt="Eco mode in cyan" /></li>
+          <li class="reveal"><span class="ev-cap">Eco+ mode - 02</span><img src="assets/case-ev/mode-eco-plus.png" width="2560" height="1921" loading="lazy" alt="Eco+ mode in deep blue" /></li>
+          <li class="reveal"><span class="ev-cap">Comfort mode</span><img src="assets/case-ev/mode-comfort.png" width="2560" height="1921" loading="lazy" alt="Comfort mode in green" /></li>
+        </ul>
+      </section>
+
+      <!-- Park + charging -->
+      <figure class="ev-fig reveal">
+        <figcaption class="ev-cap">Park screen</figcaption>
+        <div class="ev-stage">
+          <img class="ev-stage__grid-v" src="assets/case-ev/stage-grid-v.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__grid-h" src="assets/case-ev/stage-grid-h.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__screen" src="assets/case-ev/screen-park.png" width="2560" height="1920" loading="lazy" alt="Park screen with a large orange P in a glowing ring" />
+        </div>
+      </figure>
+
+      <figure class="ev-fig reveal">
+        <figcaption class="ev-cap">Charging screen</figcaption>
+        <div class="ev-stage">
+          <img class="ev-stage__grid-v" src="assets/case-ev/stage-grid-v.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__grid-h" src="assets/case-ev/stage-grid-h.svg" alt="" aria-hidden="true" />
+          <img class="ev-stage__screen" src="assets/case-ev/screen-charging.png" width="2560" height="1920" loading="lazy" alt="Charging screen showing 16% inside a green segmented ring" />
+        </div>
+      </figure>
+
+      <!-- Other screens -->
+      <section class="cs-sec">
+        <h2 class="cs-title">Other screens</h2>
+        <ul class="ev-others">
+          <li class="reveal">
+            <!-- Menu screen, rebuilt live from the Figma layers -->
+            <div class="ev-menu" role="img" aria-label="Settings menu screen: brightness, unit system, auto off, clock, power-on password, information, battery information, advanced settings">
+              <div class="ev-menu__status">
+                <span class="ev-menu__icons"><img src="assets/case-ev/menu/status-1.svg" alt="" /><img src="assets/case-ev/menu/status-2.svg" alt="" /><img src="assets/case-ev/menu/status-3.svg" alt="" /><img src="assets/case-ev/menu/status-4.svg" alt="" /></span>
+                <span class="ev-menu__time">12:40 PM</span>
+                <span class="ev-menu__charge"><small>Charge</small>88%</span>
+                <img class="ev-menu__battery" src="assets/case-ev/menu/battery.svg" alt="" />
+              </div>
+              <p class="ev-menu__title">Menu</p>
+              <ul class="ev-menu__list">
+                <li><span>Brightness Level</span><span class="ev-menu__step"><img src="assets/case-ev/menu/prev.svg" alt="" />5<img src="assets/case-ev/menu/next.svg" alt="" /></span></li>
+                <li><span>Unit System</span><span class="ev-menu__step"><img src="assets/case-ev/menu/prev.svg" alt="" />Imperial<img src="assets/case-ev/menu/next.svg" alt="" /></span></li>
+                <li><span>Auto Off</span><span class="ev-menu__step"><img src="assets/case-ev/menu/prev.svg" alt="" />10 min<img src="assets/case-ev/menu/next.svg" alt="" /></span></li>
+                <li><span>Clock Setting</span><span>17:53</span></li>
+                <li><span>Power - on Password</span><img class="ev-menu__chev" src="assets/case-ev/menu/chevron.svg" alt="" /></li>
+                <li><span>Information</span><img class="ev-menu__chev" src="assets/case-ev/menu/chevron.svg" alt="" /></li>
+                <li><span>Battery Information</span><img class="ev-menu__chev" src="assets/case-ev/menu/chevron.svg" alt="" /></li>
+                <li><span>Advanced Settings</span><img class="ev-menu__chev" src="assets/case-ev/menu/chevron.svg" alt="" /></li>
+              </ul>
+            </div>
+          </li>
+          <li class="reveal"><img src="assets/case-ev/other-menu-unit.png" width="961" height="955" loading="lazy" alt="Menu with the unit system row selected" /></li>
+          <li class="reveal"><img src="assets/case-ev/other-info.png" width="960" height="641" loading="lazy" alt="Information screen: max speed, average speed, trip, ODO and controller software version" /></li>
+          <li class="reveal"><img src="assets/case-ev/other-clock.png" width="960" height="640" loading="lazy" alt="Clock settings screen set to 17:53" /></li>
+          <li class="reveal"><img src="assets/case-ev/other-password.png" width="961" height="640" loading="lazy" alt="Power-on password settings with an on/off toggle" /></li>
+          <li class="reveal"><img src="assets/case-ev/other-factory.png" width="961" height="640" loading="lazy" alt="Factory setting confirmation dialog" /></li>
+          <li class="reveal ev-others__wide"><img src="assets/case-ev/other-resetting.png" width="961" height="640" loading="lazy" alt="Factory resetting in progress with a green progress bar" /></li>
+        </ul>
+      </section>
+
+      <section class="cs-sec">
+        <h2 class="cs-title">Summary</h2>
+        <p class="cs-lead">A sleek, performance driven EV cluster UI that merges design and function offering clear readability, intuitive navigation, and a futuristic aesthetic that complements the scooter’s engineering.</p>
+      </section>
+
+      <!-- Next case study (tablet / mobile) -->
+      <div class="next-case next-case--end">
+        <p class="next-case__title">A unified, role based platform <br />for efficient debt collections.</p>
+        <p class="next-case__desc">Story of creating a role based, industry ready debt collections platform for lenders, agencies, and agents. in just 3 months.</p>
+        <a class="next-btn" href="case-debt-collections.html">read next case study <img src="assets/icons/chevron-right.svg" width="16" height="16" alt="" /></a>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="17.9579" height="17.9579" viewBox="0 0 17.9579 17.9579" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" clip-path="url(#clip0_0_7)">
+<mask id="stroke0_0_7" fill="white">
+<path d="M8.60449 3.84344C8.60449 3.37385 8.98518 2.99316 9.45477 2.99316H12.1587C15.3613 2.99316 17.9576 5.58942 17.9576 8.79207C17.9576 11.9947 15.3613 14.591 12.1587 14.591H9.45477C8.98517 14.591 8.60449 14.2103 8.60449 13.7407V3.84344Z"/>
+</mask>
+<path id="Rectangle 36" d="M9.45477 14.591H12.1587C15.3613 14.591 17.9576 11.9947 17.9576 8.79207C17.9576 5.58942 15.3613 2.99316 12.1587 2.99316H9.45477C8.98518 2.99316 8.60449 3.37385 8.60449 3.84344V13.7407C8.60449 14.2103 8.98517 14.591 9.45477 14.591Z" stroke-width="2.99299" stroke="#313131" mask="url(#stroke0_0_7)"/>
+<path id="Vector 40" d="M1.12207 4.48926H7.10804" stroke-width="1.49649" stroke-linecap="round" stroke="#313131"/>
+<path id="Vector 41" d="M1.12207 7.48242H7.10804" stroke-width="1.49649" stroke-linecap="round" stroke="#313131"/>
+<path id="Vector 42" d="M1.12207 10.4756H7.10804" stroke-width="1.49649" stroke-linecap="round" stroke="#313131"/>
+<path id="Vector 43" d="M1.12207 13.4688H7.10804" stroke-width="1.49649" stroke-linecap="round" stroke="#313131"/>
+</g>
+<defs>
+<clipPath id="clip0_0_7">
+<rect width="17.9579" height="17.9579" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Debt collections platform — Anandhu Suresh</title>
+  <meta name="description" content="Case study: turning Excel sheets and WhatsApp files into India's collections OS. Yucollect by Yubi, a role based platform for lenders, agencies, and agents, designed and shipped in 3 months." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-bento">
+  <div class="cs-wrap">
+
+    <!-- Back (top left) -->
+    <nav class="cs-back cs-back--float" aria-label="Back">
+      <a class="back-pill" href="index.html#case-studies">
+        <img class="back-pill__icon" src="assets/icons/chevron-right.svg" width="16" height="16" alt="" />
+        go back
+      </a>
+    </nav>
+
+    <!-- Bento layout: every section is its own card -->
+    <main class="bento" data-float-panel>
+
+      <header class="bento__hero">
+        <div class="bx bx--grey bento__intro">
+          <p class="kicker kicker--muted">Case Study · B2B SaaS · <strong>0→1</strong> · 2024</p>
+          <h1 class="bento__title">Turning Excel sheets and WhatsApp files into India’s collections OS</h1>
+          <p class="bento__lead">Yucollect by Yubi, a role based platform connecting lenders, agencies, and agents. Sole designer. 3 months to MVP.</p>
+          <dl class="cs-facts cs-facts--4 bento__facts">
+            <div><dt>Role</dt><dd>Sole Product Designer</dd></div>
+            <div><dt>Team</dt><dd>1 PM · 1 PO · 5+ Devs</dd></div>
+            <div><dt>Timeline</dt><dd>3 Months · MVP</dd></div>
+            <div><dt>Platform</dt><dd>Web + Android</dd></div>
+          </dl>
+        </div>
+        <figure class="bx bx--media bento__media reveal">
+          <img src="assets/images/debt-collections.png" width="4096" height="1917" alt="The Yucollect debt collections platform dashboard on a desktop monitor" />
+        </figure>
+      </header>
+
+      <!-- Market context -->
+      <section class="bx bx--dark dc-sec">
+        <p class="kicker">Market context</p>
+        <h2 class="dc-statement">India’s debt recovery ecosystem is massive but highly fragmented.</h2>
+        <div class="bx__cols">
+          <div>
+        <ul class="cs-list cs-list--strong">
+          <li>Agencies manage ₹2.5T+ NPAs</li>
+          <li>Operations run on Excel, WhatsApp, and calls</li>
+          <li>No visibility once accounts are assigned</li>
+          <li>Sensitive borrower data shared without security</li>
+        </ul>
+          </div>
+          <div class="bx__stack">
+        <p class="cs-body">The real issue wasn’t lack of tools: <strong>it was fragmentation across roles with no shared system.</strong></p>
+        <p class="dc-pull">Yucollect was built to replace this entire chain.</p>
+          </div>
+        </div>
+      </section>
+      <!-- User research -->
+      <section class="bx bx--white dc-sec">
+        <p class="kicker">User research</p>
+        <h2 class="dc-statement">How we understood the problem</h2>
+        <div class="bx__cols">
+          <div class="bx__stack">
+        <p class="cs-body">We combined founder’s domain knowledge with primary research.</p>
+        <ul class="cs-list cs-list--strong">
+          <li>Interviews with agency supervisors across firms</li>
+          <li>Workflow mapping of allocation → assignment → execution</li>
+        </ul>
+          </div>
+          <div class="bx__stack">
+        <h3 class="cs-title">Key patterns identified</h3>
+        <ul class="cs-list cs-list--strong">
+          <li>100% relied on Excel + WhatsApp</li>
+          <li>1–2 hours daily spent preparing allocation data</li>
+          <li>No real-time tracking after assignment</li>
+          <li>Heavy dependency on manual coordination</li>
+        </ul>
+          </div>
+        </div>
+        <div class="dc-photos reveal">
+          <img src="assets/case-debt/v2-research-1.jpg" width="1800" height="1200" loading="lazy" alt="Research session: discussing workflows around a laptop" />
+          <img src="assets/case-debt/v2-research-2.jpg" width="1800" height="1350" loading="lazy" alt="Agency supervisor walking through their spreadsheet workflow at a desk" />
+        </div>
+        <p class="dc-pull dc-pull--muted">The problem isn’t knowing what to do, the tools make it harder.</p>
+      </section>
+      <!-- Identified problems -->
+      <section class="bx bx--grey dc-sec">
+        <p class="kicker">Identified problems</p>
+        <h2 class="dc-statement">Four things broken at once</h2>
+        <ul class="dc-cards">
+          <li class="dc-card reveal">
+            <svg class="dc-icon" aria-hidden="true" data-icon="pika:lock-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 17v-2m0 0c.513 0 .929-.448.929-1s-.416-1-.929-1-.929.448-.929 1 .416 1 .929 1ZM6.427 9.239V9c0-3.314 2.495-6 5.573-6 .651 0 1.277.12 1.858.341M6.427 9.24C7.113 9 8.035 9 9.697 9h4.606c1.662 0 2.584 0 3.27.239q.126.043.242.098c.951.45 1.684 1.307 2.021 2.366.253.793.176 1.794.02 3.795-.133 1.723-.2 2.584-.507 3.26-.41.901-1.119 1.604-1.987 1.969-.65.273-1.454.273-3.06.273H9.698c-1.605 0-2.408 0-3.06-.273-.867-.365-1.577-1.068-1.986-1.969-.308-.676-.374-1.537-.508-3.26-.154-2.001-.232-3.002.02-3.795.338-1.059 1.071-1.916 2.022-2.366q.117-.056.242-.098Z" fill="none"/></svg>
+            <h3 class="dc-card__title">Allocation files weren’t secure</h3>
+            <p class="dc-card__text">Sensitive borrower data shared over WhatsApp and email: no encryption, no audit trail.</p>
+          </li>
+          <li class="dc-card reveal">
+            <svg class="dc-icon" aria-hidden="true" data-icon="pika:clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4.816a.5.5 0 0 0 .231.422L15 15m6.15-3a9.15 9.15 0 1 1-18.3 0 9.15 9.15 0 0 1 18.3 0Z" fill="none"/></svg>
+            <h3 class="dc-card__title">1–2 hours of prep before work could start</h3>
+            <p class="dc-card__text">Manual comparison of allocations against historical data before a single account could be assigned.</p>
+          </li>
+          <li class="dc-card reveal">
+            <svg class="dc-icon" aria-hidden="true" data-icon="pika:eye-off" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.078 9.578c.6.935.922 1.816.922 2.422 0 2-3.5 7-9 7q-.647 0-1.255-.088m6.548-12.205C15.867 5.712 14.076 5 12 5c-5.5 0-9 5-9 7 0 1.245 1.356 3.653 3.707 5.293M17.293 6.707 22 2m-4.707 4.707L14.12 9.88m-7.414 7.414L2 22m4.707-4.707L9.88 14.12m0 0a3 3 0 1 1 4.243-4.243M9.88 14.12l4.24-4.24" fill="none"/></svg>
+            <h3 class="dc-card__title">Lenders were completely blind</h3>
+            <p class="dc-card__text">Once allocation left their hands, no progress tracking, no compliance check, just phone calls.</p>
+          </li>
+          <li class="dc-card reveal">
+            <svg class="dc-icon" aria-hidden="true" data-icon="pika:search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21 21-6.05-6.05m0 0a7 7 0 1 0-9.9-9.9 7 7 0 0 0 9.9 9.9Z" fill="none"/></svg>
+            <h3 class="dc-card__title">No structured way to find agencies</h3>
+            <p class="dc-card__text">Lender–agency relationships built entirely on word of mouth: no way to discover or evaluate partners.</p>
+          </li>
+        </ul>
+      </section>
+      <!-- Goals -->
+      <section class="bx bx--white dc-sec">
+        <p class="kicker">Goals</p>
+        <h2 class="dc-statement">What we set out to build</h2>
+        <div class="dc-goals">
+          <div class="dc-goal">
+            <p class="dc-goal__label"><span class="dc-dot dc-dot--blue" aria-hidden="true"></span>Design goal</p>
+            <p class="dc-goal__title">Make debt collection feel like a product, not a process</p>
+            <ul class="cs-list">
+              <li>Reduce supervisor prep time from hours to minutes</li>
+              <li>Create a role based system with minimal cognitive load</li>
+              <li>Build compliance into workflows</li>
+            </ul>
+          </div>
+          <div class="dc-goal">
+            <p class="dc-goal__label dc-goal__label--green"><span class="dc-dot dc-dot--green" aria-hidden="true"></span>Business goal</p>
+            <p class="dc-goal__title">Drive adoption with minimal training needed</p>
+            <ul class="cs-list">
+              <li>Enable adoption with minimal training</li>
+              <li>Provide real time visibility to lenders</li>
+              <li>Launch MVP in 3 months</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- Users -->
+      <section class="bx bx--white dc-sec">
+        <p class="kicker">The users</p>
+        <h2 class="dc-statement">Three roles. One platform. Completely different needs.</h2>
+        <ul class="dc-roles">
+          <li class="dc-role">
+            <div class="dc-role__head">
+              <svg class="dc-icon" aria-hidden="true" data-icon="pika:building-apartment-two" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 6h3m-3 4h3m-3 4h3m-3 4h3m7-4h1m-1 4h1m-5.6 4c.56 0 .84 0 1.054-.109a1 1 0 0 0 .437-.437C14 21.24 14 20.96 14 20.4V10m-1.6 12h7c.56 0 .84 0 1.054-.109a1 1 0 0 0 .437-.437C21 21.24 21 20.96 21 20.4v-7.2c0-1.12 0-1.68-.218-2.108a2 2 0 0 0-.874-.874C19.48 10 18.92 10 17.8 10H14m-1.6 12H4.6c-.56 0-.84 0-1.054-.109a1 1 0 0 1-.437-.437C3 21.24 3 20.96 3 20.4V5.2c0-1.12 0-1.68.218-2.108a2 2 0 0 1 .874-.874C4.52 2 5.08 2 6.2 2h4.6c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C14 3.52 14 4.08 14 5.2V10" fill="none"/></svg>
+              <span class="role role--lender">Lender</span>
+              <h3 class="dc-role__title">Banks &amp; NBFCs</h3>
+            </div>
+            <p class="dc-role__text">Upload allocations, monitor progress, validate compliance. Need oversight, not operations.</p>
+            <p class="dc-role__needs"><strong>Needs:</strong> Visibility without involvement</p>
+          </li>
+          <li class="dc-role">
+            <div class="dc-role__head">
+              <svg class="dc-icon" aria-hidden="true" data-icon="pika:briefcase-job" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.023 11.96A4.5 4.5 0 0 0 7.5 16h9a4.5 4.5 0 0 0 4.477-4.04m-17.954 0C3 12.495 3 13.15 3 14c0 1.861 0 2.792.245 3.545a5 5 0 0 0 3.21 3.21C7.208 21 8.139 21 10 21h4c1.861 0 2.792 0 3.545-.245a5 5 0 0 0 3.21-3.21C21 16.792 21 15.861 21 14c0-.85 0-1.506-.023-2.04m-17.954 0c.028-.634.089-1.096.222-1.505a5 5 0 0 1 3.21-3.21c.418-.136.89-.196 1.545-.223m12.977 4.939c-.028-.635-.089-1.097-.222-1.506a5 5 0 0 0-3.21-3.21c-.418-.136-.89-.196-1.545-.223m0 0V7c0-.93 0-1.395-.102-1.776a3 3 0 0 0-2.121-2.122C13.395 3 12.93 3 12 3s-1.395 0-1.777.102a3 3 0 0 0-2.12 2.122C8 5.605 8 6.07 8 7v.022m8 0C15.474 7 14.83 7 14 7h-4c-.83 0-1.474 0-2 .022M12 15v2" fill="none"/></svg>
+              <span class="role role--agency">Agency Supervisor</span>
+              <h3 class="dc-role__title">Recovery Agency</h3>
+            </div>
+            <p class="dc-role__text">Receives allocations, compares with history, segments accounts, dispatches to channels. The power user.</p>
+            <p class="dc-role__needs"><strong>Needs:</strong> Fast, structured allocation workflow</p>
+          </li>
+          <li class="dc-role">
+            <div class="dc-role__head">
+              <svg class="dc-icon" aria-hidden="true" data-icon="pika:user" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" fill="none"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 15H8a4 4 0 0 0-4 4 2 2 0 0 0 2 2h12a2 2 0 0 0 2-2 4 4 0 0 0-4-4Z" fill="none"/></svg>
+              <span class="role role--agent">Agent</span>
+              <h3 class="dc-role__title">Field &amp; Call Agents</h3>
+            </div>
+            <p class="dc-role__text">Execute collections. Field agents use FieldPlus. Call agents use CRM. See only their accounts.</p>
+            <p class="dc-role__needs"><strong>Needs:</strong> Speed and focus, not dashboards</p>
+          </li>
+        </ul>
+      </section>
+      <!-- Before / after slider -->
+      <figure class="bx bx--media compare reveal">
+        <div class="compare__stage" style="--pos: 45.3%">
+          <img class="compare__bg" src="assets/case-debt/v2-compare-bg.jpg" width="2000" height="1000" loading="lazy" alt="" />
+          <div class="compare__window">
+            <img class="compare__after" src="assets/case-debt/v2-compare-after.png" width="2880" height="2778" loading="lazy" alt="After: the Yucollect allocation summary dashboard" />
+            <img class="compare__before" src="assets/case-debt/v2-compare-before.png" width="2992" height="1934" loading="lazy" alt="Before: borrower details shared as a spreadsheet" />
+          </div>
+          <span class="compare__line" aria-hidden="true"></span>
+          <span class="compare__knob" aria-hidden="true"><img src="assets/case-debt/v2-compare-handle.svg" width="25" height="17" alt="" /></span>
+          <input class="compare__range" type="range" min="0" max="100" step="0.1" value="45.3" aria-label="Drag to compare the spreadsheet workflow (before) with the Yucollect dashboard (after)" />
+        </div>
+        <figcaption class="shot-card__cap"><span>Before: Excel</span><span>After: Yucollect</span></figcaption>
+      </figure>
+
+      <!-- Solution -->
+      <section class="bx bx--dark dc-sec">
+        <p class="kicker">The solution</p>
+        <h2 class="dc-statement">One secure chain from lender upload to last mile agent.</h2>
+        <div class="dc-steps-wrap">
+          <p class="cs-body">A role based collections OS with a single structured flow:</p>
+          <ol class="dc-steps">
+            <li><strong>Input (Lender)</strong><span>Secure allocation upload</span></li>
+            <li><strong>Processing (Supervisor)</strong><span>Automated historical merge + channel assignment</span></li>
+            <li><strong>Execution (Agent)</strong><span>Task based workflows via CRM / Field apps</span></li>
+          </ol>
+        </div>
+        <div class="dc-chart dc-chart--dark reveal" tabindex="0" role="region" aria-label="Solution flow diagram (scrolls sideways on small screens)">
+          <img src="assets/case-debt/v2-solution-chart.svg" width="1008" height="358" loading="lazy" alt="Flow: work assets (allocation file, payment file, compliance docs) feed the Channel Planner used by the agency supervisor, which assigns accounts to Field (FieldPlus app), Call (CRM) and Digital (Campaign Planner)." />
+        </div>
+        <p class="dc-pull">This mirrors existing mental models while removing manual steps.</p>
+      </section>
+      <!-- Final screens -->
+      <section class="bx bx--grey dc-sec">
+        <h2 class="dc-statement">Final screens</h2>
+        <ul class="dc-screens">
+          <li class="dc-screen reveal">
+            <div class="dc-screen__frame"><img src="assets/case-debt/v2-screen-channel-planner.png" width="2160" height="2403" loading="lazy" alt="Channel Planner: allocation summary dashboard with account counts per channel, outstanding breakup and location breakup" /></div>
+            <div class="dc-screen__info">
+              <div class="dc-screen__top"><svg class="dc-icon" aria-hidden="true" data-icon="pika:graph-bar-line" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21H7a4 4 0 0 1-4-4V3m5 14v-4m5 4V6m5 11V9" fill="none"/></svg><span class="dc-screen__num">01</span></div>
+              <h3 class="dc-screen__title">Channel Planner</h3>
+              <p class="dc-screen__text">Secure allocation intake, one click historical comparison, account assignment to channels.</p>
+              <span class="dc-tag">Core</span>
+            </div>
+          </li>
+          <li class="dc-screen reveal">
+            <div class="dc-screen__frame"><img src="assets/case-debt/v2-screen-allocation-list.png" width="2160" height="1536" loading="lazy" alt="Allocation list: a table of borrower accounts with tabs, filters and pagination" /></div>
+            <div class="dc-screen__info">
+              <div class="dc-screen__top"><svg class="dc-icon" aria-hidden="true" data-icon="pika:clipboard-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 4.038V4c0-.465 0-.697-.051-.888a1.5 1.5 0 0 0-1.06-1.06C14.697 2 14.464 2 14 2h-4c-.465 0-.697 0-.888.051a1.5 1.5 0 0 0-1.06 1.06C8 3.304 8 3.536 8 4v.038m8 0c0 .44-.001.665-.051.85a1.5 1.5 0 0 1-1.06 1.06C14.697 6 14.464 6 14 6h-4c-.465 0-.697 0-.888-.051a1.5 1.5 0 0 1-1.06-1.06C8.001 4.702 8 4.477 8 4.038m8 0c.784.047 1.34.155 1.816.397a4 4 0 0 1 1.748 1.748C20 7.04 20 8.16 20 10.4v5.2c0 2.24 0 3.36-.436 4.216a4 4 0 0 1-1.748 1.748C16.96 22 15.84 22 13.6 22h-3.2c-2.24 0-3.36 0-4.216-.436a4 4 0 0 1-1.748-1.748C4 18.96 4 17.84 4 15.6v-5.2c0-2.24 0-3.36.436-4.216a4 4 0 0 1 1.748-1.748c.475-.242 1.032-.35 1.816-.398m1 9.628 2.341 2.339a15 15 0 0 1 4.558-4.936" fill="none"/></svg><span class="dc-screen__num">02</span></div>
+              <h3 class="dc-screen__title">Allocation list</h3>
+              <p class="dc-screen__text">Every allocated account in one searchable, filterable list, ready to segment and assign.</p>
+              <span class="dc-tag">Core</span>
+            </div>
+          </li>
+          <li class="dc-screen reveal">
+            <div class="dc-screen__frame"><img src="assets/case-debt/v2-screen-summary.png" width="1440" height="1058" loading="lazy" alt="Summary: allocation overview with key metrics and a breakdown table" /></div>
+            <div class="dc-screen__info">
+              <div class="dc-screen__top"><svg class="dc-icon" aria-hidden="true" data-icon="pika:grid-dashboard-02" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6.2c0-1.12 0-1.68.218-2.108a2 2 0 0 1 .874-.874C4.52 3 5.08 3 6.2 3h.6c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C10 4.52 10 5.08 10 6.2v.6c0 1.12 0 1.68-.218 2.108a2 2 0 0 1-.874.874C8.48 10 7.92 10 6.8 10h-.6c-1.12 0-1.68 0-2.108-.218a2 2 0 0 1-.874-.874C3 8.48 3 7.92 3 6.8z" fill="none"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17.2c0-1.12 0-1.68.218-2.108a2 2 0 0 1 .874-.874C4.52 14 5.08 14 6.2 14h.6c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C10 15.52 10 16.08 10 17.2v.6c0 1.12 0 1.68-.218 2.108a2 2 0 0 1-.874.874C8.48 21 7.92 21 6.8 21h-.6c-1.12 0-1.68 0-2.108-.218a2 2 0 0 1-.874-.874C3 19.48 3 18.92 3 17.8z" fill="none"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 6.2c0-1.12 0-1.68.218-2.108a2 2 0 0 1 .874-.874C15.52 3 16.08 3 17.2 3h.6c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C21 4.52 21 5.08 21 6.2v.6c0 1.12 0 1.68-.218 2.108a2 2 0 0 1-.874.874C19.48 10 18.92 10 17.8 10h-.6c-1.12 0-1.68 0-2.108-.218a2 2 0 0 1-.874-.874C14 8.48 14 7.92 14 6.8z" fill="none"/><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 17.2c0-1.12 0-1.68.218-2.108a2 2 0 0 1 .874-.874C15.52 14 16.08 14 17.2 14h.6c1.12 0 1.68 0 2.108.218a2 2 0 0 1 .874.874C21 15.52 21 16.08 21 17.2v.6c0 1.12 0 1.68-.218 2.108a2 2 0 0 1-.874.874C19.48 21 18.92 21 17.8 21h-.6c-1.12 0-1.68 0-2.108-.218a2 2 0 0 1-.874-.874C14 19.48 14 18.92 14 17.8z" fill="none"/></svg><span class="dc-screen__num">03</span></div>
+              <h3 class="dc-screen__title">Summary</h3>
+              <p class="dc-screen__text">A real time view of allocation progress, so lenders get visibility without chasing agencies.</p>
+              <span class="dc-tag">Visibility</span>
+            </div>
+          </li>
+          <li class="dc-screen reveal">
+            <div class="dc-screen__frame"><img src="assets/case-debt/v2-screen-crm.png" width="2880" height="4180" loading="lazy" alt="CRM: borrower details view for call agents with profile, loan details and activity" /></div>
+            <div class="dc-screen__info">
+              <div class="dc-screen__top"><svg class="dc-icon" aria-hidden="true" data-icon="pika:phone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19h.01M11.4 2h1.2c2.24 0 3.36 0 4.216.436a4 4 0 0 1 1.748 1.748C19 5.04 19 6.16 19 8.4v7.2c0 2.24 0 3.36-.436 4.216a4 4 0 0 1-1.748 1.748C15.96 22 14.84 22 12.6 22h-1.2c-2.24 0-3.36 0-4.216-.436a4 4 0 0 1-1.748-1.748C5 18.96 5 17.84 5 15.6V8.4c0-2.24 0-3.36.436-4.216a4 4 0 0 1 1.748-1.748C8.04 2 9.16 2 11.4 2Z" fill="none"/></svg><span class="dc-screen__num">04</span></div>
+              <h3 class="dc-screen__title">CRM: borrower details</h3>
+              <p class="dc-screen__text">Call agents see only their accounts, with borrower and loan details in one place.</p>
+              <span class="dc-tag">Agent</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <!-- Design decisions -->
+      <section class="bx bx--white dc-sec">
+        <p class="kicker">Design decisions</p>
+        <h2 class="dc-statement">What I chose, what I rejected, and why.</h2>
+        <article class="dc-decision reveal">
+          <p class="dc-decision__num" aria-hidden="true">01</p>
+          <h3 class="dc-decision__title">The bottleneck was the 1–2 hours of prep before allocation could even start.</h3>
+          <p class="dc-decision__text">Supervisors manually compared new allocation files against historical data and updated payment details per account before assigning a single case.</p>
+          <span class="dc-tag dc-tag--amber">Decision</span>
+          <p class="dc-decision__text">Remove this from the supervisor’s plate entirely. Lenders upload files directly through the platform. Historical merging happens in the backend, surfaced as a single CTA with a progress and success state.</p>
+          <div class="dc-decision__shot"><img src="assets/case-debt/v2-compare-after.png" width="2880" height="2778" loading="lazy" alt="Allocation summary dashboard with the Assign channels call to action" /></div>
+        </article>
+      </section>
+      <!-- Design process -->
+      <section class="bx bx--white dc-sec">
+        <p class="kicker">Design process</p>
+        <h2 class="dc-statement">Started standard. Switched mid project.</h2>
+
+        <p class="dc-label">How it started</p>
+        <div class="dc-chart dc-chart--light reveal" tabindex="0" role="region" aria-label="Original process (scrolls sideways on small screens)">
+          <img src="assets/case-debt/v2-process-started.svg" width="1000" height="130" loading="lazy" alt="Original process: Define (brief, goals, constraints) → Ideate (concepts and sketches) → Wireframe (low fi flows in Figma) → Design (high fi handoff, feedback) → Ship (dev handoff)." />
+        </div>
+        <div class="dc-note">
+          <p class="dc-note__title">The switch</p>
+          <p class="dc-note__text">As AI tools matured mid project, I realised vibe coding prototypes directly in Windsurf was faster than any wireframe to Figma loop. Quick, working builds in the browser got us clearer stakeholder feedback in one session than static screens ever did. <strong>I switched the process on the spot.</strong></p>
+        </div>
+
+        <p class="dc-label">How it finished</p>
+        <div class="dc-chart dc-chart--light reveal" tabindex="0" role="region" aria-label="Final process (scrolls sideways on small screens)">
+          <img src="assets/case-debt/v2-process-finished.svg" width="1000" height="179" loading="lazy" alt="Final process: Define (brief, goals, constraints) → Vibe Code (ideate directly in Windsurf, working front end, not sketches) → Feedback (stakeholders review the live product in the browser) → Design (Figma polish + Windsurf build = front-end code)." />
+        </div>
+        <div class="dc-note">
+          <p class="dc-note__title">The result</p>
+          <p class="dc-note__text">Faster iterations, clearer feedback, and the Windsurf builds went straight into production, cutting design to dev handoff in half.</p>
+        </div>
+      </section>
+      <!-- Impact -->
+      <section class="bx bx--dark dc-sec">
+        <p class="kicker">Impact &amp; outcomes</p>
+        <h2 class="dc-statement">Shipped in 3 months. 5 lakh accounts. 50K calls. Every day.</h2>
+        <dl class="dc-stats">
+          <div><dt>accounts managed on the platform</dt><dd class="dc-stat--blue">5L+</dd></div>
+          <div><dt>CRM calls processed per day</dt><dd class="dc-stat--green">50K+</dd></div>
+          <div><dt>agencies onboarded in 3 months</dt><dd class="dc-stat--yellow">100+</dd></div>
+          <div><dt>blank canvas to live platform</dt><dd class="dc-stat--orange">3 mo</dd></div>
+        </dl>
+        <div class="bx__cols">
+          <div>
+        <p class="cs-body">Agencies picked it up with minimal training. Compliance, previously requiring physical site visits, was appreciated immediately. Agencies started training new users internally without calling us. That’s the signal the mental model was right.</p>
+          </div>
+          <div class="bx__stack">
+        <div class="dc-note">
+          <p class="dc-note__title">What I cut deliberately</p>
+          <p class="dc-note__text">The Advanced Planner (custom account sub segments) was on the roadmap. Layering it on top of a new mental model would have confused early adopters, so it was cut from the MVP. Shipping it right matters more than shipping it fast.</p>
+        </div>
+        <div class="dc-note">
+          <p class="dc-note__title">What I learned</p>
+          <p class="dc-note__text">Solo designer on a compressed timeline: speed of iteration beats perfection of presentation. Vibe coding prototypes and cutting features that created confusion were the decisions that actually moved the product forward.</p>
+        </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+      <!-- Next case study card -->
+      <section class="next-card bento__next" aria-labelledby="next-title">
+        <p class="next-card__eyebrow">Next case study</p>
+        <article class="case case--ds next-card__case">
+          <a class="case__media" href="case-design-system.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/images/design-system.png" width="956" height="748" loading="lazy" alt="" />
+          </a>
+          <div class="next-card__body">
+            <ul class="tags">
+              <li>Design system</li>
+              <li>interesting</li>
+            </ul>
+            <h2 class="case__title" id="next-title">From token based figma design system <br />to Ai native product workflow</h2>
+            <p class="case__desc">Story of how i transformed the token based design system lived on figma to a fully automated product design - frontend workflow.</p>
+            <a class="btn" href="case-design-system.html">read next case study</a>
+          </div>
+        </article>
+      </section>
+
+    <!-- Back (bottom left) -->
+    <nav class="cs-back cs-back--end" aria-label="Back">
+      <a class="back-pill" href="index.html#case-studies">
+        <img class="back-pill__icon" src="assets/icons/chevron-right.svg" width="16" height="16" alt="" />
+        go back
+      </a>
+    </nav>
+
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

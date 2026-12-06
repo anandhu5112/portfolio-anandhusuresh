@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anandhu Suresh — Product Designer</title>
+  <meta name="description" content="Anandhu Suresh — product designer working and experimenting with AI at Yubi, Bangalore." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+
+    <!-- Intro / sidebar (sticky on desktop) -->
+    <aside class="intro">
+      <div class="intro__top">
+        <div class="intro__bar">
+          <nav class="nav" aria-label="Primary">
+            <a class="nav__item is-active" href="index.html" aria-current="page">works</a>
+            <a class="nav__item" href="about.html">about</a>
+          </nav>
+          <div class="intro__actions">
+            <a class="cv-btn" href="#" download>
+              Download my cv
+              <img src="assets/icons/download.svg" width="12" height="12" alt="" />
+            </a>
+            <button class="sound-toggle" type="button" aria-pressed="true" aria-label="Sound" title="Turn sound off">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 18 18" aria-hidden="true">
+                <g transform="scale(0.75)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6667" fill="none">
+                  <path class="sound-toggle__waves" d="M17 14a2.9 2.9 0 0 0 .74-.917c.172-.344.26-.711.26-1.083 0-.371-.088-.74-.26-1.082A2.9 2.9 0 0 0 17 10m1 9c.786-.38 1.5-.939 2.102-1.642a7.8 7.8 0 0 0 1.405-2.458c.325-.92.493-1.905.493-2.9s-.168-1.98-.493-2.9a7.8 7.8 0 0 0-1.405-2.457A6.5 6.5 0 0 0 18 5" />
+                  <path d="M14 5.088v13.825c0 1.71-1.934 2.706-3.326 1.711L7.86 18.615a4.9 4.9 0 0 0-1.898-.822A4.93 4.93 0 0 1 2 12.959v-1.918a4.93 4.93 0 0 1 3.963-4.833 4.9 4.9 0 0 0 1.898-.823l2.813-2.009c1.392-.994 3.326 0 3.326 1.712Z" />
+                  <path class="sound-toggle__slash" d="M3 3l18 18" />
+                </g>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <img class="intro__avatar" src="assets/case-debt/avatar.png" width="40" height="40" alt="" />
+        <h1 class="name">anandhu suresh</h1>
+
+        <p class="bio">
+          Product designer working and <br />experimenting with ai at
+          <img class="bio__logo" src="assets/images/yubi-logo.png" width="20" height="20" alt="" />
+          yubi, bangalore.
+        </p>
+
+        <a class="link" href="mailto:work.anandhusuresh@gmail.com">
+          work.anandhusuresh@gmail.com
+          <img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" />
+        </a>
+      </div>
+
+      <ul class="socials">
+        <li><a class="link" href="https://www.linkedin.com/in/anandhu-suresh-4736b1203/" target="_blank" rel="noopener">LinkedIn<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
+        <li><a class="link" href="https://www.behance.net/anandhus" target="_blank" rel="noopener">Behance<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
+        <li><a class="link" href="https://dribbble.com/anandhu_suresh" target="_blank" rel="noopener">Dribbble<img class="link__icon" src="assets/icons/arrow.svg" width="16" height="16" alt="" /></a></li>
+      </ul>
+    </aside>
+
+    <main class="work">
+      <hr class="divider" />
+
+      <!-- Tabs (tablet / mobile only) -->
+      <div class="tabs" role="tablist" aria-label="Work">
+        <button class="tab is-active" role="tab" aria-selected="true" aria-controls="interactions" id="tab-interactions">interactions</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="case-studies" id="tab-case-studies">case studies</button>
+      </div>
+
+      <!-- Both groups share one spot; the tabs swap them -->
+      <div class="panels">
+
+      <!-- Interactions -->
+      <section class="shots" id="interactions" role="tabpanel" aria-labelledby="tab-interactions">
+        <h2 class="visually-hidden">Interactions</h2>
+        <figure class="shot shot--sip reveal">
+          <div class="shot__screen">
+            <video src="assets/videos/sip-schedule.mp4" poster="assets/videos/sip-schedule-poster.jpg" muted loop playsinline preload="metadata" aria-label="SIP schedule interaction: switching between monthly, weekly and daily"></video>
+          </div>
+        </figure>
+        <figure class="shot shot--dial reveal">
+          <div class="shot__screen">
+            <video src="assets/videos/amount-dial.mp4" poster="assets/videos/amount-dial-poster.jpg" muted loop playsinline preload="metadata" aria-label="Amount dial interaction: dragging the dial to choose an amount"></video>
+          </div>
+        </figure>
+        <figure class="shot shot--country reveal">
+          <div class="shot__screen">
+            <video src="assets/videos/country-picker.mp4" poster="assets/videos/country-picker-poster.jpg" muted loop playsinline preload="metadata" aria-label="Country picker interaction: swiping between country flags"></video>
+          </div>
+        </figure>
+        <figure class="shot shot--credit reveal">
+          <div class="shot__screen">
+            <video src="assets/videos/credit-meter.mp4" poster="assets/videos/credit-meter-poster.jpg" muted loop playsinline preload="metadata" aria-label="Credit score meter interaction: sliding to check the score as the gauge fills"></video>
+          </div>
+        </figure>
+      </section>
+
+      <!-- Case studies -->
+      <section class="cases" id="case-studies" role="tabpanel" aria-labelledby="tab-case-studies">
+        <h2 class="visually-hidden">Case studies</h2>
+
+        <article class="case case--debt reveal">
+          <a class="case__media" href="case-debt-collections.html">
+            <img src="assets/images/debt-collections.png" alt="Debt collections platform dashboard on a desktop monitor" loading="lazy" />
+          </a>
+          <ul class="tags">
+            <li>B2B Saas</li>
+            <li>UX case study</li>
+            <li>slightly boring</li>
+          </ul>
+          <h3 class="case__title">A unified, role based platform <br />for efficient debt collections.</h3>
+          <p class="case__desc">Story of creating a role based, industry ready debt collections platform for lenders, agencies, and agents. in just 3 months.</p>
+          <a class="btn" href="case-debt-collections.html">read case study</a>
+        </article>
+
+        <article class="case case--ds reveal">
+          <a class="case__media" href="case-design-system.html">
+            <img src="assets/images/design-system.png" alt="Design system components laid out on an orange canvas" loading="lazy" />
+          </a>
+          <ul class="tags">
+            <li>Design system</li>
+            <li>interesting</li>
+          </ul>
+          <h3 class="case__title">From token based figma design system <br />to Ai native product workflow</h3>
+          <p class="case__desc">Story of how i transformed the token based design system lived on figma to a fully automated product design - frontend workflow.</p>
+          <a class="btn" href="case-design-system.html">read case study</a>
+        </article>
+
+        <article class="case case--ev reveal">
+          <a class="case__media case__media--ev" href="case-ev-cluster.html">
+            <img src="assets/images/ev-cluster.png" alt="EV instrument cluster showing 120 km/h" loading="lazy" />
+          </a>
+          <ul class="tags">
+            <li>visual case study</li>
+            <li>interesting</li>
+          </ul>
+          <h3 class="case__title">Smart, Intuitive UI for Next Gen <br />EV Clusters</h3>
+          <p class="case__desc">Story of creating a role based, industry ready debt collections platform for lenders, agencies, and agents. in just 3 months.</p>
+          <a class="btn" href="case-ev-cluster.html">read case study</a>
+        </article>
+
+        <!-- Archives folder → Behance -->
+        <a class="archive reveal" href="https://www.behance.net/anandhus" target="_blank" rel="noopener" aria-label="Archives, 2018–2023. Opens Behance in a new tab">
+          <div class="folder">
+            <div class="folder__shadow" aria-hidden="true"></div>
+            <div class="folder__back" aria-hidden="true"></div>
+            <div class="folder__paper folder__paper--1" aria-hidden="true"><img src="assets/images/ev-cluster.png" alt="" loading="lazy" /></div>
+            <div class="folder__paper folder__paper--2" aria-hidden="true"><img src="assets/images/design-system.png" alt="" loading="lazy" /></div>
+            <div class="folder__paper folder__paper--3" aria-hidden="true"><img src="assets/images/debt-collections.png" alt="" loading="lazy" /></div>
+            <div class="folder__paper folder__paper--4" aria-hidden="true"><span>anandhus</span><span>Behance ↗</span></div>
+            <div class="folder__front">
+              <p class="folder__title">Archives</p>
+              <p class="folder__sub">2018–2023</p>
+              <span class="folder__btn" aria-hidden="true"><img src="assets/icons/behance.png" width="512" height="512" alt="" /></span>
+            </div>
+          </div>
+        </a>
+      </section>
+      </div>
+
+      <!-- Activity board (spells a message on hover) -->
+      <div class="activity-board" data-year="2026" data-text="DESIGN EVERYDAY"></div>
+    </main>
+
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="main.js"></script>
+  <script src="activity-board.js"></script>
+</body>
+</html>
